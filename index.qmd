@@ -9,8 +9,6 @@ about:
       href: https://github.com/<yourgithubusername>---
 ---
 
-## Bio
-
 Marina is a Master’s student at the Institute for Resources, Environment and Sustainability and a member of the CHANS Lab. Under the supervision of Dr. Kai Chan, her research explores how harmonizing environmental and religious identities can drive personal and societal transformation toward sustainability.
 
  \
