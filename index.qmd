@@ -4,7 +4,7 @@ about:
   template: jolla
   image: images/avatar.png
   links:
-    - icon: Linkedin
+    - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/marina-levy-405aa6b7/ 
     - icon: book
