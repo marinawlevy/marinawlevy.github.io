@@ -4,9 +4,12 @@ about:
   template: jolla
   image: images/avatar.png
   links:
-    - icon: github
-      text: Github
-      href: https://github.com/<yourgithubusername>---
+    - icon: Linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/marina-levy-405aa6b7/ 
+    - icon: book
+      text: UBC IRES
+      href: https://ires.ubc.ca/marina-levy/ 
 ---
 
 Marina is a Master’s student at the Institute for Resources, Environment and Sustainability and a member of the CHANS Lab. Under the supervision of Dr. Kai Chan, her research explores how harmonizing environmental and religious identities can drive personal and societal transformation toward sustainability.
