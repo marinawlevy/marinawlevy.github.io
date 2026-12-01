@@ -1,0 +1,6 @@
+---
+title: "workexperience"
+format: html
+---
+
+work experience
