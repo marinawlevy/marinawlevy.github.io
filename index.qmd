@@ -1,11 +1,14 @@
 ---
-title: "marinawlevy.github.io"
+title: "Marina Levy"
 ---
 
-This is a Quarto website.
+## Bio
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Marina is a Master’s student at the Institute for Resources, Environment and Sustainability and a member of the CHANS Lab. Under the supervision of Dr. Kai Chan, her research explores how harmonizing environmental and religious identities can drive personal and societal transformation toward sustainability.
 
-```{r}
-1 + 1
-```
+ \
+Marina holds a Bachelor of Arts in Environmental Science from Barnard College, Columbia University. Marina is passionate about education and has experience as an environmental educator and farmer. She’s passionate about figuring out how to foster more sustainable relationships between people and place and help build communities that are resilient both socially and ecologically.
+
+Outside of her studies, Marina loves to ski, camp, and hike with her dog.
+
+CHANGE
