@@ -2,6 +2,7 @@
 title: "Current Research"
 listing:
   type: grid
+  sort: false
   contents:
     - title: "Research Outline - Faith and Nature"
       description: "Academic Research Outline for the Faith and Nature Research Project"
