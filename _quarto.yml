@@ -7,26 +7,26 @@ website:
   navbar:
     left:
       - href: index.qmd
-        text: Home
+        text: " "
+        icon: house-door-fill
       - sidebar:experience
       - href: currentresearch.qmd
         text: Current Research
-
-sidebar:
-  id: experience
-  title: "Experience"
-  style: "docked"
-  background: light
-  collapse-level: 2
-  contents:
-    - additionalpages/education.qmd
-    - additionalpages/workexperience.qmd
+  sidebar:
+   id: experience
+   title: "Experience"
+   style: "docked"
+   background: light
+   collapse-level: 2
+   contents:
+     - additionalpages/education.qmd
+     - additionalpages/workexperience.qmd
 
 format:
   html:
     theme:
-      - cosmo
-      - brand
+       - cosmo
+       - brand
     css: styles.css
     toc: true
 
