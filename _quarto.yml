@@ -4,7 +4,10 @@ project:
 
 website:
   title: "Marina Levy"
+  favicon: images/favicon.png
   navbar:
+    title: false
+    logo: images/favicon.png
     left:
       - href: index.qmd
         text: " "
@@ -12,6 +15,8 @@ website:
       - sidebar:experience
       - href: currentresearch.qmd
         text: Current Research
+
+
   sidebar:
    id: experience
    title: "Experience"
@@ -25,7 +30,7 @@ website:
 format:
   html:
     theme:
-       - cosmo
+       - sandstone
        - brand
     css: styles.css
     toc: true

@@ -1,0 +1,12 @@
+color:
+  palette:
+    cream: "#FAF7F2"
+    brown: "#594a47"
+    warm-clay: "#D8A48F"
+    terracotta: "#9E4226"
+    umber: "#3D302D"
+  background: cream
+  foreground: umber
+  primary: brown
+  secondary: warm-clay
+  link: terracotta
