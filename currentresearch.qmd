@@ -1,6 +1,17 @@
 ---
 title: "Current Research"
+listing:
+  type: grid
+  contents:
+    - title: "Research Outline - Faith and Nature"
+      description: "Academic Research Outline for the Faith and Nature Research Project"
+      path: "additionalpages/researchoutline.qmd"
+      image: "images/forest.png"
+    - title: "Plastic Sunset Initiative"
+      description: "Initiative to end microplastic pollution in Canada"
+      path: "additionalpages/plasticsunset.qmd"
+      image: "images/cosphere_logo.png"
 format: html
 ---
 
-current research
+My research explores social-ecological systems, transformative environmental education, and how human values, identities, and faith shape responses to ecological and climate challenges. At the Institute for Resources, Environment and Sustainability (IRES) at UBC and in the CHANS Lab, I work with Dr. Kai Chan combining community-engaged research, science communication, and policy advocacy to examine pathways toward personal and societal sustainability.

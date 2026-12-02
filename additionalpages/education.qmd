@@ -1,15 +1,19 @@
 ---
-title: "Education and Background"
+title: "Educational Background"
 format: html
 ---
 
-#### Bachelor of Education and Teaching Certification, Beit Berl College, Buber Center for Dialogic Edcuation
+#### Bachelor of Education and Teaching Certification
+
+##### **Beit Berl College, Buber Center for Dialogic Edcuation**
 
 - Degree Completed 2026
 
 - English, Informal Education
 
-#### Bachelor of Arts, Barnard College of Columbia University
+#### Bachelor of Arts
+
+##### **Barnard College of Columbia University**
 
 - Degree Completed 2020, cum laude
 

@@ -1,0 +1,12 @@
+---
+title: "Plastic Sunset"
+format: html
+---
+
+Plastic Sunset is a youth-driven campaign inspired by research identifying key opportunities in Canada to improve management of plastics. Our first focus is on microplastics, where we’re mobilizing Canadians via education campaigning and public petitions (Federally, as well as across British Columbia and Ontario) to push for stronger government action.
+
+To read more and **sign our petitions** [Visit the Plastic Sunset Initiative Website](https://www.cosphere.net/plastic-sunset){target="_blank"}
+
+------------------------------------------------------------------------
+
+{{< video https://www.youtube.com/watch?v=xw5sZ3DI3XE >}}
